@@ -1,0 +1,18 @@
+[
+  {
+    "cca3": "CZE",
+    "borders": ["AUT","DEU","POL","SVK"]
+  },
+  {
+    "cca3": "AUT",
+    "borders": ["CZE","ITA","DEU","SVK","HUN","CHE","LIE","SVN"]
+  },
+  {
+    "cca3": "ITA",
+    "borders": ["FRA","CHE","AUT","SVN","SMR","VAT"]
+  },
+  {
+    "cca3": "DEU",
+    "borders": ["DNK","POL","CZE","AUT","CHE","FRA","LUX","BEL","NLD"]
+  }
+]
